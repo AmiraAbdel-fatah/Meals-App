@@ -23,7 +23,7 @@ UI Components: RecyclerView with DataBinding and Glide for image loading.
 Language: 100% Kotlin.
 
 
-Key Features:
+✨ Key Features:
 
 Browse Categories: Explore a wide variety of meal categories.
 
